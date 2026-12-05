@@ -1,0 +1,6 @@
+code=int(input("Enter access code:   " ))
+if code ==202 or code==000:
+    print("Gates Open: Welcome")
+else:
+    print("Gate Locked: Unauthorized Access")
+    

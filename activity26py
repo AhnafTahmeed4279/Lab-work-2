@@ -1,0 +1,15 @@
+# Question 3: Ride-Sharing Discount
+# Problem Statement:
+# A ride-sharing app gives a discount on some trips. Write a Python program that asks
+# the rider to enter the trip distance in kilometres (as a float) and the number of
+# passengers (as an integer). The discount is given if the distance is more than
+# 15.0 km OR there are 3 or more passengers. If either condition is met, print
+# "Discount Applied: 10% Off". Otherwise, print "Standard Fare".
+
+distance = float(input("Enter trip distance in km: "))
+passengers = int(input("Enter number of passengers: "))
+
+if distance > 15.0 or passengers >= 3:
+    print("Discount Applied: 10% Off")
+else:
+    print("Standard Fare")
